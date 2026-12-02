@@ -1,0 +1,7 @@
+Flask
+celery
+redis
+flower
+Pillow
+python-dotenv
+pytest
