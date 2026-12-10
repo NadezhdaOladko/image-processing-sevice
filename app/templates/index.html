@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Processor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Image Processor</h1>
+        <p>Сервис обработки изображений</p>
+
+        <form id="upload-form">
+
+            <div class="form-group">
+                <label for="images">Выберите изображения:</label>
+
+                <input
+                    type="file"
+                    id="images"
+                    name="images"
+                    accept=".png,.jpg,.jpeg,.webp"
+                    multiple
+                    required
+                >
+            </div>
+
+            <div id="file-list"></div>
+
+            <div class="form-group">
+                <label for="email">Электронная почта:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@mail.com"
+                >
+            </div>
+
+            <button type="submit" id="submit-button">
+                Обработать изображения
+            </button>
+
+        </form>
+
+        <div id="status" aria-live="polite"></div>
+
+    </main>
+
+</body>
+</html>

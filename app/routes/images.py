@@ -1,4 +1,9 @@
-from flask import Blueprint, request, jsonify
+from flask import (
+    Blueprint,
+    request,
+    jsonify,
+    render_template
+)
 from celery import group
 
 from celery_app import celery
@@ -7,6 +12,11 @@ from app.tasks.image_tasks import blur_image_task
 
 
 images_bp = Blueprint('images', __name__)
+
+
+@images_bp.route('/')
+def index():
+    return render_template('index.html')
 
 
 @images_bp.route('/blur', methods=['POST'])

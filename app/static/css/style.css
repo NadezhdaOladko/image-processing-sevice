@@ -1,0 +1,154 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f9;
+    color: #252b36;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #202938;
+}
+
+.container > p {
+    text-align: center;
+    color: #7b8494;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+input[type="file"],
+input[type="email"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce1e9;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+input[type="file"] {
+    cursor: pointer;
+}
+
+input:focus {
+    outline: none;
+    border-color: #5478e8;
+    box-shadow: 0 0 0 3px rgba(84, 120, 232, 0.12);
+}
+
+input[type="email"]::placeholder {
+    color: #a0a8b5;
+}
+
+#file-list {
+    margin-top: -12px;
+    margin-bottom: 24px;
+    font-size: 13px;
+    color: #667085;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4f6fe8;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #3d5ed0;
+}
+
+button:disabled {
+    background-color: #aab8e8;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 22px;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 28px 22px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+.preview-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.preview-item {
+    min-width: 0;
+    text-align: center;
+}
+
+.preview-item img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #dce1e9;
+}
+
+.preview-item p {
+    font-size: 11px;
+    color: #667085;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .preview-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
